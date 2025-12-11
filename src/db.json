@@ -1,0 +1,29 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "text": "Изучить компоненты Vue.js",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "text": "Создать TodoList приложение",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "text": "Похвалить себя за отличную работу",
+      "completed": false
+    },
+    {
+      "id": "1765137094574",
+      "text": "new task",
+      "completed": true
+    },
+    {
+      "id": "1765138220305",
+      "text": "тестовая задача",
+      "completed": true
+    }
+  ]
+}

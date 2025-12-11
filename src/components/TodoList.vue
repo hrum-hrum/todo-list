@@ -13,11 +13,11 @@ defineProps({
   <div class="todo-app__main">
     <ul class="todo-list">
       <TodoListItem
-        v-for="(todo, index) in todos"
+        v-for="todo in todos"
         :key="`todo_${todo.id}`"
         v-bind="todo"
         @complete-todo="() => $emit('complete-todo', todo)"
-        @remove-todo="() => $emit('remove-todo', index)"
+        @remove-todo="() => $emit('remove-todo', todo.id)"
       />
     </ul>
     <div v-if="!todos.length" class="todo-list__empty">

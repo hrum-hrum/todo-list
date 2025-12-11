@@ -1,5 +1,5 @@
 <script setup>
-import { ref, defineEmits } from 'vue'
+import { ref } from 'vue'
 import { Form, Field, ErrorMessage } from 'vee-validate'
 import * as yup from 'yup'
 
@@ -16,7 +16,6 @@ const formSubmitHandler = (values) => {
     $emit('add-todo', todoTitle.value)
     todoTitle.value = ''
   }
-  //form.reset()
 }
 </script>
 
@@ -61,18 +60,5 @@ const formSubmitHandler = (values) => {
 
 .btn--add-todo {
   border-radius: 0 5px 5px 0;
-}
-
-.message {
-  display: block;
-  margin: 0;
-  font-size: 0.75rem;
-  position: relative;
-  left: 0;
-  margin-bottom: -1rem;
-}
-
-.message--error {
-  color: #f44336;
 }
 </style>

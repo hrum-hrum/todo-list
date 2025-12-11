@@ -104,3 +104,16 @@ body {
 .todo-app__footer-text {
   flex-grow: 1;
 }
+
+.message {
+  display: block;
+  margin: 0;
+  font-size: 0.75rem;
+  position: relative;
+  left: 0;
+  margin-bottom: -1rem;
+}
+
+.message--error {
+  color: #f44336;
+}
